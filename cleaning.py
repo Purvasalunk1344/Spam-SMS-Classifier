@@ -1,6 +1,6 @@
-import string 
 import re
-import pickle
+import string
+
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 

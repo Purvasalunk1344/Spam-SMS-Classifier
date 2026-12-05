@@ -8,7 +8,6 @@ from sklearn.model_selection import train_test_split
 from cleaning import clean_text
 from train_model import load_data
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 

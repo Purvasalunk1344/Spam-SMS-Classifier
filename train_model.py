@@ -16,24 +16,21 @@ Pipeline:
 Run with:  python train_model.py
 """
 
-import re
-import string
 import pickle
 
 import pandas as pd
-
-
-from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.naive_bayes import MultinomialNB
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, precision_score, confusion_matrix, classification_report
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    precision_score,
+)
+from sklearn.model_selection import train_test_split
+from sklearn.naive_bayes import MultinomialNB
+
 from cleaning import clean_text
-
-
-
-
-
 
 
 def load_data(path: str = "spam.csv") -> pd.DataFrame:
